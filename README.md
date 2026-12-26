@@ -1,6 +1,6 @@
 # Bateria sem fio
 
-Mostra na bandeja do Windows a % de bateria de aparelhos sem fio: mouse Redragon (receptor 2.4G), Logitech e Bluetooth que informam bateria ao Windows. Avisa em 50%, 25%, 20% e 5%.
+Mostra na bandeja do Windows a % de bateria de aparelhos sem fio: mouse Redragon (receptor 2.4G), Logitech e Bluetooth que informam bateria ao Windows. Avisa em 20%, 15%, 10% e 5%.
 
 Compilar:
 

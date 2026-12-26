@@ -495,15 +495,15 @@ class BatteryIcon {
             if (step < warnedAt) {
                 warnedAt = step;
                 tray.ShowBalloonTip(8000, (v <= 5 ? "Bateria quase acabando: " : "Aviso de bateria: ") + label,
-                    label + (coarse ? " está com bateria " + Theme.Word(v).ToLowerInvariant() + "." : " está com " + v + "%.") + (v <= 20 ? " Carregue logo." : ""),
-                    v <= 25 ? ToolTipIcon.Warning : ToolTipIcon.Info);
+                    label + (coarse ? " está com bateria " + Theme.Word(v).ToLowerInvariant() + "." : " está com " + v + "%.") + " Carregue logo.",
+                    ToolTipIcon.Warning);
             }
             else if (v > warnedAt + 3) warnedAt = step; // carregou: volta a avisar (folga contra oscilação)
         }
     }
 
     // menor nível de aviso já atingido; 101 = nenhum
-    static int Step(int v) { return v <= 5 ? 5 : v <= 20 ? 20 : v <= 25 ? 25 : v <= 50 ? 50 : 101; }
+    static int Step(int v) { return v <= 5 ? 5 : v <= 10 ? 10 : v <= 15 ? 15 : v <= 20 ? 20 : 101; }
 
     void Redraw() {
         var old = lastIcon;
