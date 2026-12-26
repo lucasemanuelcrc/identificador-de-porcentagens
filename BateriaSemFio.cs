@@ -1,5 +1,4 @@
 ﻿// Bateria dos aparelhos sem fio (Bluetooth, mouse Redragon 2.4G, Logitech) na bandeja do Windows.
-// Baseado em github.com/phfreitasf/redragon-m999-battery (MIT, ver LICENSE-redragon-m999-battery.txt).
 // Protocolo (capturado do app oficial "Redragon M999" com USBPcap), canal HID vendor MI_01&COL02, relatórios de 64 bytes:
 //   envia  04 1C 00 1A 02 00 ...   (byte1 = cmd + len; antes um ping 04 AA 00 AA)
 //   recebe 04 1C 00 1A 02 00 00 00 <bateria%> ...
